@@ -1,0 +1,26 @@
+Social Events
+
+desc: 
+	- a social website where users can post about social or official events 
+	and viewers can also write Posts or comments about it.
+	- Users can do public or local Posts.
+	- Local Posts can be viewed by those who are in visibility list of the Post.
+	- Individuals can do surveys and organizations can have their own mini-election.
+	these elections can be public like a social survey or accessible for a mini-community
+	for listening to others' ideas, solutions and more.
+
+	- This website is also for fun and users may post about their adventures and achievements. 
+	their friends or other viewers are allowed to comment, like or share their posts.
+	Users can block some other users and they will not be able to see his posts
+	
+
+
+users can also do real-time message with each other or in a group.
+	
+	their are two kinds of messages:
+	1 - p2p message
+	2 - group message
+	
+	// this feature can be ignored for primary versions but can be added to pro versions
+	message contents can be images, text, pdfs and other files (file based message)
+

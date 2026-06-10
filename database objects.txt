@@ -1,0 +1,51 @@
+
+
+// an entity of any kind of user in the website
+Users:
+    user_id
+    first_name
+    last_name
+    password
+    birthdate
+    phone_number
+    email
+    creation_date : datetime
+    favorites : a comma seperated string
+
+
+Profiles:
+    username
+    User_id -> Users.user_id
+    Profile_id
+    image
+    
+    
+
+Follows:
+    follower_id -> Profiles.Profile_id
+    followed_id -> Profiles.followed_id
+    type -> Block / Friend / Neutral
+
+
+Posts:
+    post_id
+    post_profile -> Profiles.Profile_id
+    post_type default normal
+    post_title
+    post_body
+    post_image
+    likes int counter
+    comments int counter
+    post_date : datetime
+
+
+Reactions:
+    target_post -> Posts.post_id
+    reacted_profile -> Profiles.Profile_id
+    like | boolean
+    comment | varcher (255) default ""
+    comment_date | date_time
+
+
+
+
